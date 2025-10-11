@@ -1,0 +1,3 @@
+export enum APP_DEFAULTS {
+  DEFAULT_ROWS_PER_PAGE = 10,
+}
