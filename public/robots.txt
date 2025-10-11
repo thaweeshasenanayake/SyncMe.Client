@@ -1,0 +1,27 @@
+User-agent: *
+Disallow: /static/
+Disallow: /server/
+Disallow: /api/
+Disallow: /private/
+Disallow: /node_modules/
+
+# Allow all files in the public directory
+Allow: /public/*.js
+Allow: /public/*.css
+
+# Allow all files in the root directory
+Allow: /index.html
+Allow: /favicon.ico
+
+# Allow all other pages
+Allow: /
+
+# Block all other files
+Disallow: /*.map$
+Disallow: /*.log$
+Disallow: /*.json$
+Disallow: /*.lock$
+
+# Optional: block specific URL parameters
+Disallow: /*?sessionid=
+Disallow: /*?token=
